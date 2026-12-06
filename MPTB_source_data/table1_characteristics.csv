@@ -1,0 +1,52 @@
+"cohort","variable","level","statistic","estimate","denominator","percent","reason","source_file","source_row"
+"china_primary","age_group","<40 yr","n_percent",41,226,18.141592920354,"","results/locked/china_primary.csv",NA
+"china_primary","age_group","≥40 and <65 yr","n_percent",172,226,76.1061946902655,"","results/locked/china_primary.csv",NA
+"china_primary","age_group","≥65 yr","n_percent",13,226,5.75221238938053,"","results/locked/china_primary.csv",NA
+"china_primary","stage","I","n_percent",64,226,28.3185840707965,"","results/locked/china_primary.csv",NA
+"china_primary","stage","IIA","n_percent",74,226,32.7433628318584,"","results/locked/china_primary.csv",NA
+"china_primary","stage","IIB","n_percent",52,226,23.0088495575221,"","results/locked/china_primary.csv",NA
+"china_primary","stage","IIIA","n_percent",23,226,10.1769911504425,"","results/locked/china_primary.csv",NA
+"china_primary","stage","IIIB","n_percent",6,226,2.65486725663717,"","results/locked/china_primary.csv",NA
+"china_primary","stage","IIIC","n_percent",7,226,3.09734513274336,"","results/locked/china_primary.csv",NA
+"china_primary","centre","Harbin Medical University Cancer Hospital","n_percent",58,226,25.6637168141593,"","results/locked/china_primary.csv",NA
+"china_primary","centre","Jilin Cancer Hospital","n_percent",119,226,52.6548672566372,"","results/locked/china_primary.csv",NA
+"china_primary","centre","Quanzhou First Hospital Affiliated to Fujian Medical University","n_percent",8,226,3.53982300884956,"","results/locked/china_primary.csv",NA
+"china_primary","centre","The Second Affiliated Hospital of Shantou University Medical College","n_percent",6,226,2.65486725663717,"","results/locked/china_primary.csv",NA
+"china_primary","centre","The 900th Hospital of Joint Logistic Support Force","n_percent",1,226,0.442477876106195,"","results/locked/china_primary.csv",NA
+"china_primary","centre","The 901th Hospital of Joint Logistic Support Force","n_percent",1,226,0.442477876106195,"","results/locked/china_primary.csv",NA
+"china_primary","centre","The 902th Hospital of Joint Logistic Support Force","n_percent",1,226,0.442477876106195,"","results/locked/china_primary.csv",NA
+"china_primary","centre","The 903th Hospital of Joint Logistic Support Force","n_percent",1,226,0.442477876106195,"","results/locked/china_primary.csv",NA
+"china_primary","centre","The 904th Hospital of Joint Logistic Support Force","n_percent",1,226,0.442477876106195,"","results/locked/china_primary.csv",NA
+"china_primary","centre","The 905th Hospital of Joint Logistic Support Force","n_percent",1,226,0.442477876106195,"","results/locked/china_primary.csv",NA
+"china_primary","centre","The 906th Hospital of Joint Logistic Support Force","n_percent",1,226,0.442477876106195,"","results/locked/china_primary.csv",NA
+"china_primary","centre","The 907th Hospital of Joint Logistic Support Force","n_percent",1,226,0.442477876106195,"","results/locked/china_primary.csv",NA
+"china_primary","centre","The 908th Hospital of Joint Logistic Support Force","n_percent",1,226,0.442477876106195,"","results/locked/china_primary.csv",NA
+"china_primary","centre","The 909th Hospital of Joint Logistic Support Force","n_percent",1,226,0.442477876106195,"","results/locked/china_primary.csv",NA
+"china_primary","centre","The 911th Hospital of Joint Logistic Support Force","n_percent",1,226,0.442477876106195,"","results/locked/china_primary.csv",NA
+"china_primary","centre","Xinjiang Medical University Affiliated Cancer Hospital","n_percent",24,226,10.6194690265487,"","results/locked/china_primary.csv",NA
+"seer_primary","age_group","10-14 years","n_percent",3,1129,0.265721877767936,"","results/locked/seer_primary.csv",NA
+"seer_primary","age_group","15-19 years","n_percent",13,1129,1.15146147032772,"","results/locked/seer_primary.csv",NA
+"seer_primary","age_group","20-24 years","n_percent",30,1129,2.65721877767936,"","results/locked/seer_primary.csv",NA
+"seer_primary","age_group","25-29 years","n_percent",46,1129,4.07440212577502,"","results/locked/seer_primary.csv",NA
+"seer_primary","age_group","30-34 years","n_percent",48,1129,4.25155004428698,"","results/locked/seer_primary.csv",NA
+"seer_primary","age_group","35-39 years","n_percent",72,1129,6.37732506643047,"","results/locked/seer_primary.csv",NA
+"seer_primary","age_group","40-44 years","n_percent",129,1129,11.4260407440213,"","results/locked/seer_primary.csv",NA
+"seer_primary","age_group","45-49 years","n_percent",179,1129,15.8547387068202,"","results/locked/seer_primary.csv",NA
+"seer_primary","age_group","50-54 years","n_percent",189,1129,16.74047829938,"","results/locked/seer_primary.csv",NA
+"seer_primary","age_group","55-59 years","n_percent",148,1129,13.1089459698849,"","results/locked/seer_primary.csv",NA
+"seer_primary","age_group","60-64 years","n_percent",84,1129,7.44021257750221,"","results/locked/seer_primary.csv",NA
+"seer_primary","age_group","65-69 years","n_percent",57,1129,5.04871567759079,"","results/locked/seer_primary.csv",NA
+"seer_primary","age_group","70-74 years","n_percent",48,1129,4.25155004428698,"","results/locked/seer_primary.csv",NA
+"seer_primary","age_group","75-79 years","n_percent",33,1129,2.9229406554473,"","results/locked/seer_primary.csv",NA
+"seer_primary","age_group","80-84 years","n_percent",26,1129,2.30292294065545,"","results/locked/seer_primary.csv",NA
+"seer_primary","age_group","85-89 years","n_percent",14,1129,1.2400354295837,"","results/locked/seer_primary.csv",NA
+"seer_primary","age_group","90+ years","n_percent",10,1129,0.885739592559787,"","results/locked/seer_primary.csv",NA
+"seer_primary","stage","I","n_percent",104,1129,9.21169176262179,"","results/locked/seer_primary.csv",NA
+"seer_primary","stage","IIA","n_percent",399,1129,35.3410097431355,"","results/locked/seer_primary.csv",NA
+"seer_primary","stage","IIB","n_percent",361,1129,31.9751992914083,"","results/locked/seer_primary.csv",NA
+"seer_primary","stage","IIIA","n_percent",6,1129,0.531443755535872,"","results/locked/seer_primary.csv",NA
+"seer_primary","stage","IIIB","n_percent",36,1129,3.18866253321523,"","results/locked/seer_primary.csv",NA
+"seer_primary","stage","IIIC","n_percent",2,1129,0.177147918511957,"","results/locked/seer_primary.csv",NA
+"seer_primary","stage","IIINOS","n_percent",1,1129,0.0885739592559787,"","results/locked/seer_primary.csv",NA
+"seer_primary","stage","IV","n_percent",21,1129,1.86005314437555,"","results/locked/seer_primary.csv",NA
+"seer_primary","stage","UNK Stage","n_percent",199,1129,17.6262178919398,"","results/locked/seer_primary.csv",NA

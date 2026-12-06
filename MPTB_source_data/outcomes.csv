@@ -1,0 +1,7 @@
+"cohort","metric","estimate","reason","source_row"
+"china_primary","records",226,"",NA
+"china_primary","recurrence_events",142,"",NA
+"china_primary","death_before_recurrence",0,"",NA
+"china_primary","all_cause_deaths",62,"",NA
+"seer_primary","records",1129,"",NA
+"seer_primary","all_cause_deaths",289,"",NA

@@ -1,0 +1,8 @@
+"predictor","china_source","seer_source","included_anchor","incompatibility"
+"age","Age category midpoint","Exact age",TRUE,""
+"t","T","Derived AJCC T",TRUE,""
+"n","N","Derived AJCC N",TRUE,""
+"m","M","Derived AJCC M",TRUE,""
+"stage","AJCC stage","Adjusted AJCC stage",TRUE,""
+"surgery","Surgery text","Surgery code",TRUE,""
+"tumour_size","Not collected as an independent field","Tumor Size",FALSE,"SEER-only; T retained without fabricating Chinese size"
